@@ -1,0 +1,24 @@
+{
+  "name": "cosmox-telegram-bot-nextgen",
+  "version": "1.0.0",
+  "description": "Bot Telegram CosmoX Next-Gen v5.0 avec signaux automatiques ultra-fiables",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "build": "echo 'No build step required'",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "cosmox",
+    "signaux",
+    "jsonbin"
+  ],
+  "author": "CosmoX Bot",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.61.0"
+  }
+}
